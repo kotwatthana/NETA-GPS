@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/kotwatthana/NETA-GPS/releases/download/V1.5/NetaGpsSender-1.5.apk",
-  "notes": "หน้าตาใหม่แบ่งเป็นการ์ดตามหมวด (จอรถปลายทาง / ส่งตำแหน่ง / ส่งไฟล์ / อัปเดต) · ส่งไฟล์เข้าจอ NLauncher 2.12 ได้ · อัปเดตผ่าน update.json และมีปุ่ม \"วันหลัง\" เลื่อนครั้งละ 7 วัน"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/kotwatthana/NETA-GPS/releases/download/V1.6/NetaGpsSender-1.6.apk",
+  "notes": "แก้หาจอไม่เจอตอนมือถือปล่อยฮอตสปอต (โชว์ IP ฮอตสปอตแทน 100.x และกวาดหาจอทั้งวง) · โหลดอัปเดตมีแถบ % · ต้องใช้คู่กับ NLauncher 2.13 ถึงจะหาจอเจอโดยไม่เปิด GPS"
 }
